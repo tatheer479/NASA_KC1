@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,ROC_AUC
+Baseline,0.8977,0.6,0.2069,0.3077,0.8492
+Weighted,0.75,0.2597,0.6897,0.3774,0.827
+Tuned Weighted,0.7348,0.2588,0.7586,0.386,0.8518
